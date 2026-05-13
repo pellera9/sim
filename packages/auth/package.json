@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@sim/db": "workspace:*",
-    "better-auth": "1.3.12"
+    "better-auth": "1.4.9"
   },
   "devDependencies": {
     "@sim/tsconfig": "workspace:*",
